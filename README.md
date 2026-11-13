@@ -1,5 +1,7 @@
 # Luu Van Loi
 
+<p align="center"><img src="assets/hero.jpg" alt="Pencil drawing of two engineers and a small robot crossing a plank bridge over a gap" width="100%"></p>
+
 Full-stack and DevOps engineer in Da Nang, Vietnam. Open to remote roles.
 
 
